@@ -2,17 +2,17 @@
 
 declare(strict_types=1);
 
-namespace PhoneBurner\LinkTortilla\Tests;
+namespace WickedByte\LinkTortilla\Tests;
 
 use Generator;
 use GuzzleHttp\Psr7\Uri;
-use PhoneBurner\LinkTortilla\Link;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\UriInterface;
 use Psr\Link\EvolvableLinkInterface;
 use Stringable;
+use WickedByte\LinkTortilla\Link;
 
 final class LinkTest extends TestCase
 {

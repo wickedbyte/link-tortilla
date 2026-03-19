@@ -5,7 +5,7 @@ Provides a simple set of traits to allow wrapping user classes as [PSR-13 Link]
 easy addition of convenience methods, while maintaining compatibility with code
 that relies on the underlying PSR interfaces.
 
-For convenience, this project also includes `\PhoneBurner\LinkTortilla\Link`, a
+For convenience, this project also includes `\WickedByte\LinkTortilla\Link`, a
 simple implementation of the PSR-13 `Psr\Link\EvolvableLinkInterface` that can
 be used as the instance passed into the wrapper class.
 
@@ -14,7 +14,7 @@ be used as the instance passed into the wrapper class.
 The preferred method of installation is to use [Composer](https://getcomposer.org/):
 
 ```bash
-composer require phoneburner/link-tortilla
+composer require wickedbyte/link-tortilla
 ```
 
 This library currently requires PHP >= 8.2 and [`psr/link`](https://github.com/php-fig/link) ^2.0.
@@ -31,7 +31,7 @@ and proxy to the wrapped Link.
 
 declare(strict_types=1);
 
-use PhoneBurner\LinkTortilla\LinkWrapper;
+use WickedByte\LinkTortilla\LinkWrapper;
 use Psr\Link\LinkInterface;
 
 class MyWrappedLink implements LinkInterface

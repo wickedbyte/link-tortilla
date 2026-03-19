@@ -1,5 +1,5 @@
 {
-  "name": "phoneburner/link-tortilla",
+  "name": "wickedbyte/link-tortilla",
   "description": "Provides a simple set of traits to allow wrapping user classes as PSR-13 Link implementations.",
   "license": "MIT",
   "type": "library",
@@ -34,12 +34,12 @@
   "prefer-stable": true,
   "autoload": {
     "psr-4": {
-      "PhoneBurner\\LinkTortilla\\": "src/"
+      "WickedByte\\LinkTortilla\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "PhoneBurner\\LinkTortilla\\Tests\\": "tests/"
+      "WickedByte\\LinkTortilla\\Tests\\": "tests/"
     }
   },
   "scripts": {

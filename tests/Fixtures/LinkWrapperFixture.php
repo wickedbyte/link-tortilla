@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace PhoneBurner\LinkTortilla\Tests\Fixtures;
+namespace WickedByte\LinkTortilla\Tests\Fixtures;
 
-use PhoneBurner\LinkTortilla\LinkWrapper;
 use Psr\Link\LinkInterface;
+use WickedByte\LinkTortilla\LinkWrapper;
 
 class LinkWrapperFixture implements LinkInterface
 {

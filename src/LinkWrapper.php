@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PhoneBurner\LinkTortilla;
+namespace WickedByte\LinkTortilla;
 
 use Psr\Link\LinkInterface;
 
