@@ -1,5 +1,9 @@
 # Link Tortilla - PSR-13 Hypermedia Links Wrapper
 
+> This project is an independently maintained fork of [phoneburner/link-tortilla](https://github.com/phoneburner/link-tortilla), originally
+> released under the MIT license, by the original project authors. This fork is neither affiliated with nor endorsed by
+> PhoneBurner.
+
 Provides a simple set of traits to allow wrapping user classes as [PSR-13 Link]
 (https://www.php-fig.org/psr/psr-13/) implementations. Wrapping the class allows
 easy addition of convenience methods, while maintaining compatibility with code
