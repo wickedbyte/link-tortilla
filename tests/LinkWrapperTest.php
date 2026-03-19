@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace WickedByte\LinkTortilla\Tests;
+namespace WickedByte\Tests\LinkTortilla;
 
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 use WickedByte\LinkTortilla\Link;
-use WickedByte\LinkTortilla\Tests\Fixtures\LinkWrapperFixture;
+use WickedByte\Tests\LinkTortilla\Fixture\LinkWrapperFixture;
 
 final class LinkWrapperTest extends TestCase
 {

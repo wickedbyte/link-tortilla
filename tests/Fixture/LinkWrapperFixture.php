@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace WickedByte\LinkTortilla\Tests\Fixtures;
+namespace WickedByte\Tests\LinkTortilla\Fixture;
 
 use Psr\Link\LinkInterface;
 use WickedByte\LinkTortilla\LinkWrapper;

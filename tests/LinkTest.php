@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace WickedByte\LinkTortilla\Tests;
+namespace WickedByte\Tests\LinkTortilla;
 
 use Generator;
 use GuzzleHttp\Psr7\Uri;
