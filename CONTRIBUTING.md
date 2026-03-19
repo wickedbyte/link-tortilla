@@ -116,11 +116,7 @@ make phpunit
 ```
 
 [github]: https://github.com/wickedbyte/link-tortilla
-
 [issues]: https://github.com/wickedbyte/link-tortilla/issues
-
 [pull requests]: https://github.com/wickedbyte/link-tortilla/pulls
-
 [per-cs]: https://www.php-fig.org/per/coding-style/
-
 [gh-flow]: https://guides.github.com/introduction/flow/
