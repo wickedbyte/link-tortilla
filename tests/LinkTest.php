@@ -125,6 +125,14 @@ final class LinkTest extends TestCase
     }
 
     #[Test]
+    public function makeHandlesNullRelArgument(): void
+    {
+        $link = Link::make(null, 'https://example.com');
+        self::assertSame('https://example.com', $link->getHref());
+        self::assertSame([], $link->getRels());
+    }
+
+    #[Test]
     #[DataProvider('dataProviderIsTemplatedReturnsTrueIfLinkIsTemplated')]
     public function isTemplatedReturnsTrueIfLinkIsTemplated(bool $expected, string $href): void
     {
