@@ -42,14 +42,6 @@
       "PhoneBurner\\LinkTortilla\\Tests\\": "tests/"
     }
   },
-  "config": {
-    "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true,
-      "phpstan/extension-installer": true
-    },
-    "sort-packages": true
-  },
-  "extra": {},
   "scripts": {
     "lint": [
       "@putenv XDEBUG_MODE=off",
@@ -83,5 +75,12 @@
       "@putenv XDEBUG_MODE=off",
       "@php vendor/bin/rector process --dry-run"
     ]
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "phpstan/extension-installer": true
+    },
+    "sort-packages": true
   }
 }

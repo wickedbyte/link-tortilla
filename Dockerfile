@@ -34,14 +34,6 @@ else \
     echo 'Skipping Installation of the Xdebug Extension...'; \
 fi
 
-#RUN pie install xdebug/xdebug
-#RUN <<-EOF
-#  set -eux
-#  export MAKEFLAGS="-j $(nproc)"
-#  pecl install xdebug
-#  docker-php-ext-enable xdebug
-#EOF
-
 RUN <<-EOF
   set -eux
   mkdir -p "/home/dev/.composer";
