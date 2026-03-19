@@ -1,8 +1,8 @@
 {
   "name": "wickedbyte/link-tortilla",
   "description": "Provides a simple set of traits to allow wrapping user classes as PSR-13 Link implementations.",
-  "license": "MIT",
   "type": "library",
+  "license": "MIT",
   "keywords": [
     "psr",
     "psr-13",
