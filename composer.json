@@ -13,7 +13,11 @@
   "authors": [
     {
       "name": "Andy Snell",
-      "email": "andy@phoneburner.com"
+      "email": "andy@wickedbyte.com"
+    },
+    {
+      "name": "Tim Lytle",
+      "email": "tim@timlytle.net"
     }
   ],
   "require": {
