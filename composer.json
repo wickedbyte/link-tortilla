@@ -4,11 +4,12 @@
   "type": "library",
   "license": "MIT",
   "keywords": [
-    "psr",
-    "psr-13",
-    "link",
+    "http",
     "http-link",
-    "http"
+    "hypermedia",
+    "link",
+    "psr",
+    "psr-13"
   ],
   "authors": [
     {
