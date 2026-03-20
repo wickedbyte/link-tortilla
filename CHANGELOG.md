@@ -20,31 +20,28 @@ as updates to the project's dependencies and configuration. The most significant
 the organization namespace from `PhoneBurner` to `WickedByte`, which will need to be updated in any code that depends on
 this project.
 
+### Fixed
+
+- `LinkWrapper` now throws `UnexpectedValueException` when accessed before `setWrapped()` is called, instead of a PHP
+  uninitialized property `Error`
+
 ### Changed
 
-- Renamed organization namespace from `PhoneBurner` to `WickedByte`
-- Standardized test namespace to `WickedByte\Tests\LinkTortilla` and renamed `tests/Fixtures/` to `tests/Fixture/`
-- Updated composer package name from `phoneburner/link-tortilla` to `wickedbyte/link-tortilla`
-- Updated default PHP version in Docker configuration to 8.5
-- Renamed `docker-compose.yml` to `compose.yml`
-- Replaced `phoneburner/coding-standard` with `wickedbyte/coding-standard`
-- Updated development dependencies to latest versions
-- Updated GitHub Actions to run on PHP version matrix (8.2, 8.3, 8.4, 8.5)
-- Updated CONTRIBUTING.md and SECURITY.md files
-- Replaced `salt-lite` Docker image naming with project-specific names
-- Fixed Dockerfile nested heredoc to use distinct delimiters
-- Added `sharing=locked` to Dockerfile apt-get cache mount
-- Installed PHP `zip` extension in Dockerfile
-- Changed `XDEBUG_MODE` default from `debug` to `off` in `.env.dist`
-- Improved CI workflow security (use env vars in sed, add Docker Buildx)
+- **Breaking:** Renamed organization namespace from `PhoneBurner\LinkTortilla` to `WickedByte\LinkTortilla`
+- **Breaking:** Updated composer package name from `phoneburner/link-tortilla` to `wickedbyte/link-tortilla`
+- **Dev:** Standardized test namespace to `WickedByte\Tests\LinkTortilla`, renamed `tests/Fixtures/` to `tests/Fixture/`
+- **Dev:** Replaced `phoneburner/coding-standard` with `wickedbyte/coding-standard`
+- **Dev:** Updated all development dependencies to latest versions
+- **Dev:** Updated GitHub Actions to run on PHP version matrix (8.2, 8.3, 8.4, 8.5)
+- **Dev:** Updated default Docker PHP version to 8.5, renamed `docker-compose.yml` to `compose.yml`
+- **Dev:** Various Dockerfile improvements (heredoc delimiters, apt cache locking, zip extension)
+- **Dev:** Made `GITHUB_TOKEN` optional (only needed for API rate-limit relief)
 
 ### Added
 
 - Added WickedByte copyright to LICENSE file
-- Added fork notice to README.md
-- Added `homepage` and `prefer-stable` to composer.json
-- Added CODE_OF_CONDUCT.md (Contributor Covenant 3.0)
-- Added test for `Link::make()` with null rel argument
+- **Dev:** Added `homepage` and `prefer-stable` to composer.json
+- **Dev:** Added CODE_OF_CONDUCT.md, updated CONTRIBUTING.md and SECURITY.md
 
 ## [1.0.1] - 2025-11-13
 
