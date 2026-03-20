@@ -35,12 +35,15 @@ this project.
 - Fixed Dockerfile nested heredoc to use distinct delimiters
 - Added `sharing=locked` to Dockerfile apt-get cache mount
 - Installed PHP `zip` extension in Dockerfile
+- Changed `XDEBUG_MODE` default from `debug` to `off` in `.env.dist`
+- Improved CI workflow security (use env vars in sed, add Docker Buildx)
 
 ### Added
 
 - Added WickedByte copyright to LICENSE file
 - Added fork notice to README.md
 - Added `homepage` and `prefer-stable` to composer.json
+- Added test for `Link::make()` with null rel argument
 
 ## 1.0.1 - 2025-11-13
 
