@@ -43,6 +43,7 @@ this project.
 - Added WickedByte copyright to LICENSE file
 - Added fork notice to README.md
 - Added `homepage` and `prefer-stable` to composer.json
+- Added CODE_OF_CONDUCT.md (Contributor Covenant 3.0)
 - Added test for `Link::make()` with null rel argument
 
 ## 1.0.1 - 2025-11-13
