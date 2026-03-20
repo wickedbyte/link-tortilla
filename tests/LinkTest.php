@@ -247,4 +247,11 @@ final class LinkTest extends TestCase
         self::assertNotSame($link, $evolved);
         self::assertSame(['self'], $evolved->getRels());
     }
+
+    #[Test]
+    public function withHrefThrowsExceptionIfHrefIsEmpty(): void
+    {
+        $this->expectException(\InvalidArgumentException::class);
+        Link::make('self', 'https://example.com')->withHref('');
+    }
 }

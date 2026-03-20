@@ -8,7 +8,7 @@ use Psr\Link\LinkInterface;
 
 trait LinkWrapper
 {
-    private LinkInterface $wrapped;
+    private LinkInterface|null $wrapped = null;
 
     protected function setWrapped(LinkInterface $link): void
     {
@@ -17,21 +17,21 @@ trait LinkWrapper
 
     public function getHref(): string
     {
-        return $this->wrapped->getHref();
+        return ($this->wrapped ?? throw new \UnexpectedValueException('must set wrapped link first'))->getHref();
     }
 
     public function isTemplated(): bool
     {
-        return $this->wrapped->isTemplated();
+        return ($this->wrapped ?? throw new \UnexpectedValueException('must set wrapped link first'))->isTemplated();
     }
 
     public function getRels(): array
     {
-        return $this->wrapped->getRels();
+        return ($this->wrapped ?? throw new \UnexpectedValueException('must set wrapped link first'))->getRels();
     }
 
     public function getAttributes(): array
     {
-        return $this->wrapped->getAttributes();
+        return ($this->wrapped ?? throw new \UnexpectedValueException('must set wrapped link first'))->getAttributes();
     }
 }

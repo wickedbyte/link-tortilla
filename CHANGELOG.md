@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## 3.0.0 - 2026-03-19 (Project Forked)
+## [3.0.0] - 2026-03-19 (Project Forked)
 
 Forked from [phoneburner/link-tortilla](https://github.com/phoneburner/link-tortilla).
 
@@ -46,7 +46,7 @@ this project.
 - Added CODE_OF_CONDUCT.md (Contributor Covenant 3.0)
 - Added test for `Link::make()` with null rel argument
 
-## 1.0.1 - 2025-11-13
+## [1.0.1] - 2025-11-13
 
 ### Added
 
@@ -64,8 +64,13 @@ this project.
 
 - Fix whitespace issues in .gitattributes
 
-## 1.0.0 - 2025-07-29
+## [1.0.0] - 2025-07-29
 
 ### Added
 
 - Initial Project Release.
+
+[Unreleased]: https://github.com/wickedbyte/link-tortilla/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/wickedbyte/link-tortilla/compare/v1.0.1...v3.0.0
+[1.0.1]: https://github.com/wickedbyte/link-tortilla/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/wickedbyte/link-tortilla/releases/tag/v1.0.0

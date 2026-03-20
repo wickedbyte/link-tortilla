@@ -6,7 +6,9 @@ namespace WickedByte\Tests\LinkTortilla;
 
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
+use Psr\Link\LinkInterface;
 use WickedByte\LinkTortilla\Link;
+use WickedByte\LinkTortilla\LinkWrapper;
 use WickedByte\Tests\LinkTortilla\Fixture\LinkWrapperFixture;
 
 final class LinkWrapperTest extends TestCase
@@ -36,5 +38,16 @@ final class LinkWrapperTest extends TestCase
         $link = new LinkWrapperFixture($wrapped_link);
 
         self::assertTrue($link->isTemplated());
+    }
+
+    #[Test]
+    public function linkWrapperThrowsExceptionWhenAccessedWithoutWrappedLink(): void
+    {
+        $link = new class () implements LinkInterface {
+            use LinkWrapper;
+        };
+
+        $this->expectException(\UnexpectedValueException::class);
+        $link->getHref();
     }
 }
