@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-18
+
 ### Added
 
 - Support for PHP 8.6
@@ -71,7 +73,8 @@ this project.
 
 - Initial Project Release.
 
-[Unreleased]: https://github.com/wickedbyte/link-tortilla/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/wickedbyte/link-tortilla/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/wickedbyte/link-tortilla/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/wickedbyte/link-tortilla/compare/v1.0.1...v3.0.0
 [1.0.1]: https://github.com/wickedbyte/link-tortilla/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/wickedbyte/link-tortilla/releases/tag/v1.0.0
