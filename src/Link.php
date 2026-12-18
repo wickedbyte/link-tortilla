@@ -7,6 +7,9 @@ namespace WickedByte\LinkTortilla;
 use Psr\Link\EvolvableLinkInterface;
 use Stringable;
 
+/**
+ * @see \WickedByte\Tests\LinkTortilla\LinkTest
+ */
 class Link implements EvolvableLinkInterface
 {
     final private function __construct(
